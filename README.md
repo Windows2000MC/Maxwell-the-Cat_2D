@@ -41,6 +41,10 @@ Highest - 800x480 resolution
 
 Asserts are collected from the original JAR
 
+# Vendor API
+
+Uses early beta version of [tanvirJ2ME-135 (Audio)](https://github.com/Windows2000MC/tanvirJ2ME) API for audio output (Only MIDI)
+
 # Licence
 
-[MIT Licence](LICENCE)
+Uses [MIT Licence](LICENCE)
