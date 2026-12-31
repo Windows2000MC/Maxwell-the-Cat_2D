@@ -3,7 +3,7 @@ A 2D port version ot the original 'Maxwell the Cat' J2ME Tech Demo by Shinovon a
 
 # Development
 
-Currently work in progress...
+Coded on J2ME SDK Mobile on Symphony D54+
 
 # Image Section (WIP)
 
@@ -21,16 +21,25 @@ Original version only shows the demo but this version has some extra features
 
 1. Sound can be toggle in 'About' Screen
 2. Holding the '9' Key shows the FPS counter
-3. Has MIDlet Verification to check if the MIDlet is generic or not (WIP)
+3. Pressing '*' enables full screen
 
 # Key Mapping Support
 
-This port can be run on any java phone including the motorola ones that has different key codes (-21 for left soft key and -22 for right soft key). I'm planning to add the touch screen support so it will possible to use this on touch enabled java phone.
+This port can be run on any java phone including the motorola ones that has different key codes (-21 for left soft key and -22 for right soft key).
 
 # Recommended Screen Size
 
 Minimum is 176x220 resolution to run this demo properly.
 
-Recommended - 240x320, 320x240 (for phones that has QWERTY keyboard), 640x360 (for J2ME Loader) resolution
+Recommended - 240x320, 320x240 (for phones that has QWERTY keyboard), 360x640 (for J2ME Loader) resolution
 
 Highest - 800x480 resolution
+
+# Honorable Credits
+
+[Shinovon](https://github.com/shinovon) - Original MIDI file
+Asserts are collected from the original JAR
+
+# Licence
+
+[MIT Licence](LICENCE)
