@@ -39,6 +39,8 @@ Highest - 800x480 resolution
 
 [Shinovon](https://github.com/shinovon) - Original MIDI file
 
+[Dash animation v2](https://github.com/Dahmalahi) - Canvas example sample from J2ME IDE
+
 Asserts are collected from the original JAR
 
 # Vendor API
