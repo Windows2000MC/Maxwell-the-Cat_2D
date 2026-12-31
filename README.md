@@ -38,6 +38,7 @@ Highest - 800x480 resolution
 # Honorable Credits
 
 [Shinovon](https://github.com/shinovon) - Original MIDI file
+
 Asserts are collected from the original JAR
 
 # Licence
