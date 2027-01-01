@@ -5,7 +5,7 @@ A 2D port version of the original 'Maxwell the Cat' J2ME Tech Demo by Shinovon a
 
 Coded on J2ME SDK Mobile on Symphony D54+
 
-# Image Section (WIP)
+# Image Section
 
 <img width="240" height="320" alt="1000060997" src="https://github.com/user-attachments/assets/36b05271-f435-4566-b93f-5c9dfb4c5218" />
 
